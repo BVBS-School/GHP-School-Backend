@@ -78,7 +78,6 @@ app.post("/about/director/add", verifyToken, directorAdd);
 app.post("/about/director/edit", verifyToken, directorEdit);
 app.use("/result", require("./routes/resultRoutes"));
 app.use("/fees", require("./routes/feesRoutes"));
-app.use("/feesnotes", require("./routes/feesNotesRoutes"));
 app.use("/facilities", require("./routes/facilitiesRoutes"));
 app.use("/donation", require("./routes/donationRoutes"));
 app.use("/inquiry", require("./routes/InquiryRoutes"));
